@@ -1,0 +1,22 @@
+{
+  "project_title": "Water Quality Prediction and Analysis",
+  "selected_model": "Decision Tree",
+  "selection_criterion": "Highest F1-score for potable class (label 1) on the fixed held-out test set",
+  "random_state": 42,
+  "test_size": 0.2,
+  "training_rows": 2620,
+  "testing_rows": 656,
+  "target_column": "Potability",
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "warning": "Predictions are not a substitute for laboratory water testing."
+}
