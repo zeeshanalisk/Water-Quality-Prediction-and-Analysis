@@ -2,7 +2,7 @@
   <img src="assets/project_banner.svg" alt="Water Quality Prediction and Analysis — Machine Learning for Water Quality Screening" width="100%" />
 
   <h1>Water Quality Prediction and Analysis</h1>
-  <p><strong>VOIS AICTE AIML · Major Project · Batch 2 (2026–2027)</strong></p>
+  <p><strong>VOIS AICTE AIML · Major Project (2026–2027)</strong></p>
   <p>
     An end-to-end machine-learning study that explores water-quality measurements,
     compares classification models, and predicts the dataset's <code>Potability</code> label.
